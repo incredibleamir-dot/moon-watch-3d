@@ -65,15 +65,9 @@ astronomy dependency. The HORIZONS check needs a network connection on demand.
 
 ![Main window - 3D scene with sighting panel](shots_3d/app_window.png)
 
-![Sun view - camera framed on the sun](shots_3d/sun_view.png)
-
-![Moon view - camera framed on the moon](shots_3d/moon_view.png)
-
 ![Setup modal - date and location](shots_3d/setup_modal.png)
 
 ![Live panel - real-time Sun-Earth-Moon](shots_3d/panel_live.png)
-
-![Verify panel - NASA HORIZONS check](shots_3d/panel_verify.png)
 
 ## Download & run
 
@@ -106,22 +100,6 @@ same package used by the 2D app) and has no external dependencies.
 | `F11` / `F` button  | toggle fullscreen              |
 | Drag the window edge | resize (HUD re-scales live)   |
 | `Esc` / quit button | close the app                  |
-
-## Batch stills
-
-Render still frames and exit without an interactive window:
-
-```
-python moon_sight.py --shot <dir>   # default dir: shots_3d
-```
-
-Writes into the chosen directory:
-
-* `app_window.png` - full HUD at the default 1920x1080 layout
-* `sun_view.png` - camera framed on the sun
-* `moon_view.png` - camera framed on the moon
-* `setup_modal.png` - the date & location setup dialog
-* `panel_live.png`, `panel_verify.png` - the live and verify panels
 
 ## Scene scale
 
